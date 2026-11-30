@@ -16,7 +16,10 @@ window.SITE_CONFIG = {
     { image: "Image/choc-5.webp", name: "تنسيقة الشوكولاتة الفضية" },
     { image: "Image/choc-6.webp", name: "برج الشوكولاتة المتدرج" },
     { image: "Image/choc-7.webp", name: "باقة الشوكولاتة في وعاء كريستال" },
-    { image: "Image/choc-8.webp", name: "شوكولاتة التوت الفاخرة" }
+    { image: "Image/choc-8.webp", name: "شوكولاتة التوت الفاخرة" },
+    { image: "Image/choc-9.png", name: "تشكيلة الشوكولاتة الفاخرة الأولى" },
+    { image: "Image/choc-10.png", name: "تشكيلة الشوكولاتة الفاخرة الثانية" },
+    { image: "Image/choc-11.png", name: "تشكيلة الشوكولاتة الفاخرة الثالثة" }
   ],
   messageTemplate: "السلام عليكم، حاب أستفسر عن {name} من تشكيلة الشوكولاتة."
 };
